@@ -5,9 +5,9 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Palette, Sparkles, Loader2, HeartHandshake, Info } from "lucide-react";
+import { Palette, Sparkles, Loader2, HeartHandshake } from "lucide-react";
 import { generatePalette, generateWeddingWisdom } from "@/app/actions";
-import { weddingDetails } from "@/lib/mockData";
+import Image from "next/image";
 
 interface Color {
     name: string;
@@ -239,20 +239,22 @@ export function BridesmaidCorner() {
                 <CardContent>
                     <div className="grid grid-cols-2 gap-4">
                         <div className="h-64 rounded-md overflow-hidden relative group">
-                            <img
+                            <Image
                                 src="/sage green bridesmaid.jpg"
                                 alt="Bridesmaid Dress Style A"
-                                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                fill
+                                className="object-cover transition-transform duration-500 group-hover:scale-105"
                             />
                             <div className="absolute bottom-0 left-0 right-0 bg-black/40 text-white p-2 text-center text-sm backdrop-blur-sm">
                                 Classic Sage
                             </div>
                         </div>
                         <div className="h-64 rounded-md overflow-hidden relative group">
-                            <img
+                            <Image
                                 src="/gold bridesmaid.jpg"
                                 alt="Bridesmaid Dress Style B"
-                                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                fill
+                                className="object-cover transition-transform duration-500 group-hover:scale-105"
                             />
                             <div className="absolute bottom-0 left-0 right-0 bg-black/40 text-white p-2 text-center text-sm backdrop-blur-sm">
                                 Modern Gold

@@ -83,7 +83,7 @@ export async function generateWeddingWisdom() {
         `;
         const result = await model.generateContent(prompt);
         return result.response.text();
-    } catch (error) {
+    } catch {
         return "Remember: The most important thing is that you're marrying your best friend. Everything else is just decoration.";
     }
 }

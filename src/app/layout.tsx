@@ -7,8 +7,8 @@ const lato = Lato({ subsets: ["latin"], weight: ["100", "300", "400", "700", "90
 const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair" });
 
 export const metadata: Metadata = {
-  title: "Wedding Planner",
-  description: "Plan your perfect wedding",
+  title: "The Ultimate Wedding Planner | AI-Powered Premium Organizer",
+  description: "An elegant, modern, AI-powered wedding planning experience. Create custom bridesmaid palettes with Google Gemini, manage budgets, track RSVPs, curate interactive guest seating plans, and explore dynamic design themes.",
 };
 
 import { ThemeProvider } from "@/context/ThemeContext";

@@ -1,6 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { guests } from "@/lib/mockData";
-import { Search } from "lucide-react";
 
 export function SeatingChart() {
     // Group guests by table

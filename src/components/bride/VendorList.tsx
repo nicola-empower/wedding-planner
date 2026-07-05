@@ -1,4 +1,5 @@
-﻿import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import Image from "next/image";
 import { vendors } from "@/lib/mockData";
 import { Check, Star, MapPin, Phone, Mail, Globe, Users } from "lucide-react";
 import {
@@ -21,10 +22,11 @@ export function VendorList() {
                         <DialogTrigger asChild>
                             <Card className="overflow-hidden cursor-pointer hover:shadow-lg transition-shadow duration-300 group">
                                 <div className="h-48 relative">
-                                    <img
+                                    <Image
                                         src={vendor.image}
                                         alt={vendor.category}
-                                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                        fill
+                                        className="object-cover transition-transform duration-500 group-hover:scale-105"
                                     />
                                     {vendor.booked && (
                                         <div className="absolute top-2 right-2 bg-primary text-primary-foreground px-2 py-1 rounded-full text-xs flex items-center shadow-sm">
@@ -55,11 +57,12 @@ export function VendorList() {
                                 </DialogDescription>
                             </DialogHeader>
                             <div className="grid gap-4 py-4">
-                                <div className="h-64 w-full rounded-md overflow-hidden">
-                                    <img
+                                <div className="h-64 w-full rounded-md overflow-hidden relative">
+                                    <Image
                                         src={vendor.image}
                                         alt={vendor.name}
-                                        className="w-full h-full object-cover"
+                                        fill
+                                        className="object-cover"
                                     />
                                 </div>
                                 <p className="text-muted-foreground leading-relaxed">

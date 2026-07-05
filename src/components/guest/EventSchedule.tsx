@@ -1,6 +1,6 @@
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { schedule } from "@/lib/mockData";
-import { Clock, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 
 export function EventSchedule() {
     return (
