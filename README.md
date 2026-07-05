@@ -9,13 +9,10 @@
 
 **A premium, AI-powered wedding planning experience and digital concierge designed for the modern couple.**
 
-This application represents the future of event planning software, blending elegant design, seamless user experience, and cutting-edge technology to simplify the most important day of your life. 
+This application represents the future of event planning software. Blending elegant design with cutting-edge technology to simplify the most important day of your life.
 
-Features range from budget tracking and guest list management to an interactive guest concierge and an **integrated Google Gemini AI stylist** that offers personalized bridesmaids color palettes based on color seasons and etiquette rules.
 
----
-
-## 🌟 Key Features
+##  Key Features
 
 ### 👰 For the Bride & Groom (The Wedding Command Centre)
 Manage every wedding detail without the stress from a centralized, highly interactive coordinator dashboard.
@@ -48,107 +45,37 @@ These themes map directly to custom CSS variables in Tailwind CSS v4, supporting
 
 ---
 
-## 🛠 Technical Stack & Architecture
+##  Technical Stack
 
-This application is built using modern standards compatible with **2026 React & Next.js production systems**:
+Built with the latest web technologies to ensure performance, scalability, and a premium user experience.
 
-*   **Framework**: [Next.js 16.0.7](https://nextjs.org/) utilizing the **App Router**, Server Components, and native Server Actions (`"use server"`).
-*   **Library**: [React 19.2.0](https://react.dev/) using advanced concurrent features, context-driven state management, and modern catch binding.
-*   **Styling**: [Tailwind CSS v4.0](https://tailwindcss.com/) - Leveraging Tailwind's new CSS-first configuration, custom `@theme` variables, CSS-based `@utility` layers, and optimised `@layer base` setups.
-*   **AI Engine**: [Google Gemini API](https://deepmind.google/technologies/gemini/) using the `@google/generative-ai` SDK and the highly-efficient `gemini-2.0-flash` model.
-*   **Accessibility & Icons**: Prebuilt and optimised SVGs using [Lucide React](https://lucide.dev/) and accessible primitives using [Radix UI](https://www.radix-ui.com/).
-*   **Performance Optimisation**: Utilises Next.js `<Image />` tags with absolute/fill layouts to ensure zero layout shifts and optimised content painting (LCP).
+-   **Framework**: [Next.js 14](https://nextjs.org/) (App Router & Server Components)
+-   **Language**: [TypeScript](https://www.typescriptlang.org/) for robust, type-safe code.
+-   **Styling**: [Tailwind CSS v4](https://tailwindcss.com/) - Utilising the latest features for high-performance, utility-first styling.
+-   **AI Integration**: [Google Gemini API](https://deepmind.google/technologies/gemini/) for generative design features.
+-   **UI Components**: Custom-built accessible components using [Lucide React](https://lucide.dev/) icons and [Radix UI](https://www.radix-ui.com/).
+-   **Animation**: Smooth, native-feeling transitions for a polished feel.
 
----
+##  Getting Started
 
-## 📂 Project Structure
+This is a developer-ready demo. To run it locally:
 
-```text
-wedding/
-├── .next/                  # Built Next.js output
-├── public/                 # Static assets (images, fonts, videos)
-│   ├── ballroom.png
-│   ├── cake.png
-│   ├── flowers.png
-│   └── sage green bridesmaid.jpg
-├── src/
-│   ├── app/                # Next.js App Router Page directories
-│   │   ├── actions.ts      # Server Actions (Gemini API integrations)
-│   │   ├── bride/          # Bride Dashboard layout and page
-│   │   ├── guest/          # Guest Concierge view and page
-│   │   ├── globals.css     # Tailwind CSS v4 stylesheets and themes
-│   │   ├── layout.tsx      # Global shell layout with metadata and SEO
-│   │   └── page.tsx        # Central portal page
-│   ├── components/         # Reusable React components
-│   │   ├── bride/          # Budget, BridesmaidCorner, GuestList, VendorList
-│   │   ├── guest/          # EventSchedule, SeatingChart
-│   │   ├── shared/         # Navbar, ThemeSwitcher, VideoHeader, Gallery
-│   │   └── ui/             # Core accessible UI components (Button, Dialog, etc.)
-│   ├── context/            # React Context for global state
-│   │   └── ThemeContext.tsx# Theme Switcher state and wrapper
-│   └── lib/
-│       ├── mockData.ts     # Mock data for budget, vendors, guests, schedules
-│       └── utils.ts        # Helper functions (cn class-merger utility)
-├── eslint.config.mjs       # ESLint 9+ Flat configuration file
-├── package.json            # Scripts & project dependencies
-├── tsconfig.json           # TypeScript configuration
-└── README.md               # Project documentation
-```
+1.  **Clone the repository**
+2.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
+3.  **Set up Environment**:
+    Create a `.env.local` file and add your Google Gemini API key:
+    ```bash
+    GOOGLE_API_KEY=your_api_key_here
+    ```
+4.  **Run the development server**:
+    ```bash
+    npm run dev
+    ```
+5.  Open [http://localhost:3000](http://localhost:3000) to see the magic.
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-Make sure you have [Node.js](https://nodejs.org/) installed (v18.0.0 or higher recommended).
-
-### 1. Clone the repository
-```bash
-git clone https://github.com/nicola-empower/wedding.git
-cd wedding
-```
-
-### 2. Install dependencies
-Install standard project packages:
-```bash
-npm install
-```
-
-### 3. Configure the Environment
-Create a `.env.local` file in the root of the project and insert your Google Gemini API key:
-```env
-GOOGLE_API_KEY=your_gemini_api_key_here
-```
-> **Note**: You can obtain a free Gemini API key from the [Google AI Studio](https://aistudio.google.com/).
-
-### 4. Run the Development Server
-Launch the development server with Turbopack:
-```bash
-npm run dev
-```
-Open [http://localhost:3000](http://localhost:3000) in your browser to experience the application.
-
-### 5. Production Build & Linting
-Verify code health and build optimized pages:
-```bash
-# Check code style and typescript errors
-npm run lint
-
-# Build the production bundle
-npm run build
-
-# Start production server locally
-npm start
-```
-
----
-
-## 🔒 Developer Standards & Health Checks
-
-The codebase adheres to strict modern guidelines:
-*   **ESLint 9+ Flat Config**: Managed via [eslint.config.mjs](eslint.config.mjs). Completely free of unused imports, unreferenced variables, or type mismatches.
-*   **TypeScript Strict Mode**: Fully typed interfaces for mock data structures, component props, and API response structures.
-*   **Optimised Image Delivery**: Standardised image formatting using Next.js optimized rendering mechanisms.
-
----
-*Designed & Developed with ♥ by Nicola Berry.*
+*Designed and Developed by Nicola Berry.*
